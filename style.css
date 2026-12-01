@@ -1,0 +1,775 @@
+
+/* STUDENTOS - CSS using colour names */
+
+/* 1. Basic page settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: midnightblue;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.section {
+    width: 92%;
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* 2. Navigation bar */
+.navbar {
+    min-height: 78px;
+    padding: 12px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: black;
+    border-bottom: 1px solid darkslateblue;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.logo-icon {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    background: linear-gradient(135deg, deepskyblue, blueviolet);
+    box-shadow: 0 0 18px blueviolet;
+}
+
+.logo-purple {
+    color: violet;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-links a {
+    color: lavender;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: white;
+    text-shadow: 0 0 10px violet;
+}
+
+.sign-in {
+    padding: 10px 22px;
+    border-radius: 25px;
+    background: linear-gradient(90deg, blueviolet, mediumblue);
+    box-shadow: 0 0 18px blueviolet;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* 3. Hero section */
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding-top: 55px;
+    padding-bottom: 35px;
+    background:
+        radial-gradient(circle at 78% 50%, darkslateblue, transparent 35%),
+        radial-gradient(circle at 15% 85%, indigo, transparent 30%);
+}
+
+.hero-content {
+    width: 55%;
+    position: relative;
+    z-index: 2;
+}
+
+.small-label {
+    display: inline-block;
+    padding: 8px 17px;
+    margin-bottom: 18px;
+    border: 1px solid slateblue;
+    border-radius: 25px;
+    color: white;
+    background-color: darkslategray;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 7vw, 88px);
+    line-height: 1.05;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.gradient-text {
+    color: violet;
+    background: linear-gradient(90deg, violet, royalblue);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero h2 {
+    font-size: clamp(20px, 2.5vw, 31px);
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.hero-content p {
+    max-width: 590px;
+    color: lavender;
+    font-size: 17px;
+    margin-bottom: 27px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 18px;
+}
+
+.primary-button,
+.secondary-button,
+.small-button {
+    display: inline-block;
+    border-radius: 28px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-button {
+    padding: 13px 25px;
+    background: linear-gradient(100deg, darkviolet, royalblue);
+    box-shadow: 0 0 18px blueviolet;
+}
+
+.primary-button:hover,
+.sign-in:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px blueviolet;
+}
+
+.secondary-button {
+    padding: 12px 20px;
+    border: 1px solid slateblue;
+}
+
+.secondary-button:hover,
+.small-button:hover {
+    background-color: indigo;
+}
+
+/* Student illustration */
+.hero-art {
+    width: 42%;
+    min-height: 360px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.student-glow {
+    width: 260px;
+    height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 50%;
+    background: radial-gradient(circle, royalblue, midnightblue 60%, transparent 72%);
+    box-shadow: 0 0 55px mediumblue;
+    position: relative;
+    z-index: 2;
+}
+
+.student-emoji {
+    font-size: 135px;
+    filter: drop-shadow(0 0 18px royalblue);
+}
+
+.laptop {
+    width: 130px;
+    height: 82px;
+    margin-top: -18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 5px solid royalblue;
+    border-bottom: 12px solid blueviolet;
+    border-radius: 10px;
+    background: linear-gradient(135deg, navy, indigo);
+    color: deepskyblue;
+    font-size: 40px;
+    font-weight: bold;
+    box-shadow: 0 0 22px blueviolet;
+}
+
+.orbit {
+    position: absolute;
+    width: 95%;
+    height: 150px;
+    border: 2px solid slateblue;
+    border-radius: 50%;
+    transform: rotate(-22deg);
+    box-shadow: 0 0 15px mediumblue;
+}
+
+.orbit-two {
+    width: 110%;
+    height: 210px;
+    border-color: deepskyblue;
+    transform: rotate(25deg);
+}
+
+.floating-card {
+    position: absolute;
+    z-index: 3;
+    padding: 12px 18px;
+    border: 1px solid slateblue;
+    border-radius: 14px;
+    background-color: midnightblue;
+    box-shadow: 0 0 18px mediumblue;
+    text-align: center;
+    font-size: 25px;
+}
+
+.floating-card span {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.learn-card {
+    top: 18px;
+    left: 0;
+}
+
+.build-card {
+    top: 35px;
+    right: 0;
+}
+
+.grow-card {
+    bottom: 28px;
+    right: 0;
+}
+
+/* 4. Four main pillars */
+.pillars {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 10px;
+    margin-bottom: 75px;
+}
+
+.pillar-card {
+    padding: 20px 12px;
+    text-align: center;
+    border: 1px solid darkslateblue;
+    border-radius: 18px;
+    background: linear-gradient(145deg, darkslateblue, midnightblue);
+    transition: 0.3s;
+}
+
+.pillar-card:hover,
+.course-card:hover,
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: mediumslateblue;
+    box-shadow: 0 0 22px slateblue;
+}
+
+.pillar-icon {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.pillar-card h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.pillar-card p {
+    color: lavender;
+    font-size: 13px;
+}
+
+/* 5. Popular courses */
+.courses {
+    padding-bottom: 65px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.section-heading > span {
+    width: 55px;
+    height: 2px;
+    background: linear-gradient(90deg, blueviolet, deepskyblue);
+}
+
+.section-heading h2 {
+    font-size: 30px;
+}
+
+.section-heading p {
+    color: lightsteelblue;
+    font-size: 14px;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.course-card {
+    overflow: hidden;
+    border: 1px solid darkslateblue;
+    border-radius: 15px;
+    background-color: midnightblue;
+    transition: 0.3s;
+}
+
+.course-art {
+    min-height: 145px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle, darkblue, midnightblue 70%);
+}
+
+.web-art {
+    background: radial-gradient(circle, darkslateblue, midnightblue 70%);
+}
+
+.ai-art {
+    background: radial-gradient(circle, navy, midnightblue 70%);
+}
+
+.data-art {
+    background: radial-gradient(circle, steelblue, midnightblue 70%);
+}
+
+.level {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 4px 9px;
+    border-radius: 15px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.beginner {
+    background-color: teal;
+}
+
+.intermediate {
+    background-color: indigo;
+}
+
+.course-symbol {
+    font-size: 65px;
+    text-shadow: 0 0 20px royalblue;
+}
+
+.course-info {
+    padding: 14px;
+}
+
+.course-info h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.course-info p {
+    color: lightsteelblue;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.course-info a {
+    color: violet;
+    font-size: 13px;
+}
+
+/* 6. Practice, projects, career and AI cards */
+.services {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    padding-bottom: 60px;
+}
+
+.service-card {
+    min-height: 190px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    overflow: hidden;
+    border: 1px solid darkslateblue;
+    border-radius: 18px;
+    background:
+        radial-gradient(circle at 90% 50%, indigo, transparent 38%),
+        midnightblue;
+    transition: 0.3s;
+}
+
+.service-text {
+    max-width: 65%;
+}
+
+.service-icon {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.service-card h2 {
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.service-card p {
+    color: lavender;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.small-button {
+    padding: 9px 16px;
+    font-size: 12px;
+    background: linear-gradient(90deg, blueviolet, mediumblue);
+}
+
+.service-visual {
+    min-width: 95px;
+    text-align: center;
+    color: deepskyblue;
+    font-size: 45px;
+    font-weight: bold;
+    text-shadow: 0 0 18px mediumblue;
+}
+
+.code-visual {
+    font-size: 28px;
+    line-height: 2;
+}
+
+.laptop-visual {
+    width: 100px;
+    height: 75px;
+    min-width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid royalblue;
+    border-bottom-width: 10px;
+    border-radius: 8px;
+    background-color: navy;
+}
+
+.career-visual,
+.bot-visual {
+    font-size: 65px;
+}
+
+/* 7. Community section */
+.community {
+    margin-bottom: 25px;
+    padding: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border: 1px solid slateblue;
+    border-radius: 18px;
+    background: linear-gradient(100deg, darkslateblue, midnightblue);
+}
+
+.community-icon {
+    font-size: 30px;
+}
+
+.community h2 {
+    font-size: 24px;
+}
+
+.community p {
+    color: lavender;
+    font-size: 14px;
+}
+
+/* 8. Final call-to-action */
+.cta {
+    margin-top: 35px;
+    margin-bottom: 45px;
+    padding: 22px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border: 1px solid slateblue;
+    border-radius: 18px;
+    background: linear-gradient(100deg, indigo, navy, midnightblue);
+    box-shadow: 0 0 22px slateblue;
+}
+
+.trophy {
+    font-size: 38px;
+}
+
+.cta h2 {
+    font-size: 21px;
+}
+
+.cta p {
+    color: lavender;
+    font-size: 13px;
+}
+
+/* 9. Footer */
+.footer {
+    padding: 35px 4%;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 1.2fr;
+    gap: 25px;
+    border-top: 1px solid darkslateblue;
+    background-color: black;
+}
+
+.footer-brand p {
+    color: lightsteelblue;
+    font-size: 13px;
+    margin-top: 8px;
+    margin-left: 53px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.footer-column h3 {
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+.footer-column a {
+    color: lightsteelblue;
+    font-size: 13px;
+}
+
+.footer-column a:hover {
+    color: violet;
+}
+
+.social-links {
+    display: flex;
+    gap: 12px;
+}
+
+.social-links a {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: darkslateblue;
+    color: white;
+    font-weight: bold;
+}
+
+.footer-tagline {
+    color: violet;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: bold;
+    text-align: center;
+}
+
+.copyright {
+    padding: 15px 10px;
+    border-top: 1px solid darkslateblue;
+    color: lightsteelblue;
+    background-color: midnightblue;
+    text-align: center;
+    font-size: 12px;
+}
+
+/* 10. Tablet screen */
+@media (max-width: 900px) {
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .hero-art {
+        width: 40%;
+    }
+
+    .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* 11. Mobile screen */
+@media (max-width: 600px) {
+    .navbar {
+        padding: 15px 4%;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .sign-in {
+        padding: 8px 15px;
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 40px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-art {
+        width: 100%;
+        min-height: 300px;
+    }
+
+    .student-glow {
+        width: 220px;
+        height: 220px;
+    }
+
+    .student-emoji {
+        font-size: 110px;
+    }
+
+    .pillars {
+        grid-template-columns: repeat(2, 1fr);
+        margin-bottom: 55px;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .services {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        padding: 20px;
+    }
+
+    .community,
+    .cta {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-brand,
+    .footer-tagline {
+        grid-column: 1 / -1;
+    }
+
+    .copyright {
+        font-size: 10px;
+        line-height: 1.8;
+    }
+}
